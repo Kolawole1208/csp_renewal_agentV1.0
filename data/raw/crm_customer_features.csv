@@ -1,0 +1,4 @@
+customer_id,tenure_months,engagement_score,previous_renewals
+CUST001,24,0.8,2
+CUST002,12,0.5,1
+CUST003,36,0.9,3

@@ -1,0 +1,4 @@
+customer_id,customer_name,subscription_id,offer_id,offer_name,commitment_end_date,status,quantity,billing_cycle
+CUST001,Acme Corp,SUB123,O365_BUS_PREMIUM,Microsoft 365 Business Premium,2026-05-15,Active,10,Monthly
+CUST002,Beta Ltd,SUB456,AZURE_VM,Azure D2s v3,2026-05-20,Active,5,Monthly
+CUST003,Gamma Inc,SUB789,O365_E3,Microsoft 365 E3,2026-05-25,Active,20,Annual
